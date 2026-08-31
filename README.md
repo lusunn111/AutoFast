@@ -188,6 +188,25 @@ AutoFast is motivated by a broader transition across inference systems, model ec
 
 Other projects shaping the landscape include [FlagOS](https://github.com/flagos-ai), [SGLang](https://github.com/sgl-project/sglang), [Apache TVM](https://github.com/apache/tvm), [Triton](https://github.com/triton-lang/triton), and [RoboNix](https://github.com/syswonder/robonix).
 
+## Initial repository layout
+
+```text
+core/             # Shared optimization concepts and orchestration
+analyzers/        # Model and workload analysis
+methods/          # Reusable optimization methods
+agent/            # Optimization planning and exploration
+runners/          # Local, container, and remote execution
+verifiers/        # Correctness, quality, and performance validation
+exporters/        # Deployment and report export
+registry/         # Workload, method, and evidence indexes
+schemas/          # Shared machine-readable specifications
+examples/         # Minimal examples
+docs/             # Design and user documentation
+tests/            # Future tests
+```
+
+These directories currently define project boundaries only. They intentionally contain no implementation while the interfaces remain under discussion.
+
 ## Current status
 
 This first public release is intentionally a vision document.

@@ -188,6 +188,25 @@ AutoFast 的愿景来自推理系统、模型生态、具身智能和自动优�
 
 影响这一领域的其他代表性项目还包括 [FlagOS](https://github.com/flagos-ai)、[SGLang](https://github.com/sgl-project/sglang)、[Apache TVM](https://github.com/apache/tvm)、[Triton](https://github.com/triton-lang/triton) 和 [RoboNix](https://github.com/syswonder/robonix)。
 
+## 初始仓库结构
+
+```text
+core/             # 公共优化概念与流程组织
+analyzers/        # 模型与工作负载分析
+methods/          # 可复用优化方法
+agent/            # 优化规划与探索
+runners/          # 本地、容器与远程执行
+verifiers/        # 正确性、质量与性能验证
+exporters/        # 部署与报告导出
+registry/         # 工作负载、方法与证据索引
+schemas/          # 公共机器可读规范
+examples/         # 最小示例
+docs/             # 设计与使用文档
+tests/            # 后续测试
+```
+
+这些目录目前只用于表达项目边界，在接口尚未讨论清楚之前，有意不加入实现代码。
+
 ## 当前状态
 
 第一次公开发布将有意保持为一份愿景文档。
