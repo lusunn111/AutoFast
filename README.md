@@ -193,10 +193,12 @@ Other projects shaping the landscape include [FlagOS](https://github.com/flagos-
 ```text
 core/             # Shared optimization concepts and orchestration
 analyzers/        # Model and workload analysis
+candidates/       # Paper-derived methods awaiting validation
 methods/          # Reusable optimization methods
 agent/            # Optimization planning and exploration
 runners/          # Local, container, and remote execution
 verifiers/        # Correctness, quality, and performance validation
+evidence/         # Reproducible positive and negative results
 exporters/        # Deployment and report export
 registry/         # Workload, method, and evidence indexes
 schemas/          # Shared machine-readable specifications
@@ -206,6 +208,8 @@ tests/            # Future tests
 ```
 
 These directories currently define project boundaries only. They intentionally contain no implementation while the interfaces remain under discussion.
+
+Methods summarized from papers should enter `candidates/` first. Only reproducibly validated capabilities should move into `methods/`, while both successful and failed validation results should remain in `evidence/` with their applicable models, workloads, runtimes, and hardware.
 
 ## Current status
 
